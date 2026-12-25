@@ -163,8 +163,8 @@ void calculateHealth()
 
     // Vibration Penalty
     // Around 9.8 m/s² is normal because of gravity.
-    /*if (vibration > 10.5)
-        health -= (vibration - 10.5) * 15;*/
+    if (vibration > 10.5)
+        health -= (vibration - 10.5) * 15;
 
     if (health > 100)
         health = 100;
